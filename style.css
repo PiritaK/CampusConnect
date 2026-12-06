@@ -51,7 +51,7 @@ header  a {font-size: 3em;
           margin-left:10px}
 
 .hello {font-size: 1.2em;}
-.welcome {background-image: url(kuvat/koulu.jpg);
+.welcome {background-image: url("koulu.jpg");
 background-repeat: no-repeat;
 background-size: cover;
 padding: 10px;
