@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pikalinkit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p><a href="index.html">&lt CampusConnect </a>
+<header>
+    <h1>CampusConnect</h1>
+</header>
+
+<input
+type="search"
+id="search"
+class="search"
+placeholder="Hae palvelua...">
+
+<p id="no-results" style="display:none;">
+    Hakusanalla ei löytynyt tuloksia.
+</p>
+
+<div class="card">
+    <h3>Moodle</h3>
+    <p>Kurssit ja tehtävät</p>
+    <a href="https://hhmoodle.haaga-helia.fi/login/index.php" target="_blank">
+        Siirry Moodleen
+    </a>
+</div>
+
+<div class="card">
+    <h3>Peppi</h3>
+    <p>Ilmoittautuminen ja arvosanat</p>
+    <a href="https://idpt.haaga-helia.fi/idp/profile/SAML2/Redirect/SSO;jsessionid=3jwdti5cddh41v2oymdb5la7q?execution=e1s1">
+        Avaa Peppi
+    </a>
+</div>
+
+<div class="card">
+    <h3>IT-palvelut</h3>
+    <p>Tuki ja salasanat</p>
+    <a href="https://www.haaga-helia.fi/fi/opiskelu/helpdesk-it-palvelut">
+        Avaa IT-palvelut
+    </a>
+</div>
+<div class="card">
+    <h3>Opiskelijaravintolat</h3>
+    <p>Päivän ruokalistat ja aukioloajat</p>
+    <a href="https://www.haaga-helia.fi/fi/ohjaus-ja-hyvinvointi/ruokailu">
+        Avaa ruokalistat
+    </a>
+</div>
+<div class="card">
+    <h3>Raportointiohjeet</h3>
+    <p>Haaga-Helian Raportointiohjeet</p>
+    <a href="https://www.haaga-helia.fi/fi/opiskelu/raportointiohjeet">
+        Avaa raportointiohjeet
+    </a>
+</div>
+<div class="card">
+    <h3>Opinto-opas</h3>
+    <p>Haaga-Helia opinto-opas</p>
+    <a href="https://opinto-opas.haaga-helia.fi/">
+        Avaa Opinto-opas
+    </a>
+</div>
+
+</main>
+
+<nav>
+    <a href="etusivu.html"> Etusivu</a>
+    <a href="pikalinkit.html">Luettelo</a>
+    <a href="Opiskelijasovellukset.html">Opiskelijasovellukset</a>
+</nav>
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".card");
+const noResults = document.getElementById("no-results");
+
+search.addEventListener("input", () => {
+    const value = search.value.toLowerCase();
+    let found = false;
+
+    cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+
+        if (text.includes(value)) {
+            card.style.display = "";
+            found = true;
+        } else {
+            card.style.display = "none";
+        }
+    });
+
+    noResults.style.display = found ? "none" : "block";
+});
+</script>
+
+</body>
+</html>
