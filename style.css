@@ -35,13 +35,23 @@ color-scheme: light;
     color: var(--color-text);
     
   }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    
+  }
  
   header {
     background-color: var(--color-background-secondary);
     color: var(--color-text-secondary);
-    padding:1px;
+    padding:100px 20px;
     text-align: center;
     font-family: var(--font-heading);
+    background-image: url("koulu.jpg");
+background-repeat: no-repeat;
+background-size: cover;
      }
 
 
@@ -51,9 +61,7 @@ header  a {font-size: 3em;
           margin-left:10px}
 
 .hello {font-size: 1.2em;}
-.welcome {background-image: url("koulu.jpg");
-background-repeat: no-repeat;
-background-size: cover;
+.welcome {
 padding: 10px;
 font-weight: bold;}
 
